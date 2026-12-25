@@ -27,6 +27,7 @@ Blasphemous'un bütün metni Türkçe: menüler, konuşmalar, eşya ve dua açı
 ## Oyunda nasıl görünüyor?
 
 <p align="center">
+  <img src="gorseller/ana-menu.png" width="98%" alt="Ana menü: Hac Yolu, Seçenekler, Ekstralar, Çıkış">
   <img src="gorseller/envanter.png" width="49%" alt="Envanter: Diken eşyasının Türkçe açıklaması">
   <img src="gorseller/harita.png" width="49%" alt="Harita: SESSİZ KEDER KARDEŞLİĞİ">
 </p>

@@ -1,13 +1,17 @@
 # Blasphemous – Türkçe Yama
 
-Blasphemous'un bütün metni Türkçe: menüler, konuşmalar, eşya ve dua açıklamaları, öğreticiler, harita. Çeviri İngilizceden yapıldı, anlamı belirsiz yerlerde oyunun asıl dili olan İspanyolcaya bakıldı. **ğ, ş, ı, İ** harfleri oyunun kendi piksel yazı stilinde görünür.
+Blasphemous'un bütün metni Türkçe: menüler, konuşmalar, eşya ve dua açıklamaları, öğreticiler, harita. Çeviri İngilizceden yapıldı, anlamı belirsiz yerlerde oyunun asıl dili olan İspanyolcaya bakıldı. **ğ, ş, ı, İ** harfleri oyunun kendi piksel yazı stilinde görünür. Tek dosya indirilir, tek pencereden kurulur, aynı pencereden kaldırılır.
+
+<p align="center">
+  <img src="gorseller/pencere.png" width="620" alt="Blasphemous Türkçe Yama penceresi">
+</p>
 
 <p align="center">
   <a href="https://github.com/vechiron/Blasphemous-TR/releases/latest/download/BlasphemousTR-Kurulum.exe"><img src="gorseller/dugme-indir.png" width="210" alt="Yamayı indir"></a>
 </p>
 
 <p align="center">
-  BlasphemousTR-Kurulum.exe, 2 MB · <a href="https://github.com/vechiron/Blasphemous-TR/releases">Tüm sürümler</a>
+  BlasphemousTR-Kurulum.exe, 1 MB · <a href="https://github.com/vechiron/Blasphemous-TR/releases">Tüm sürümler</a>
 </p>
 
 <p align="center">
@@ -29,49 +33,66 @@ Blasphemous'un bütün metni Türkçe: menüler, konuşmalar, eşya ve dua açı
 
 ## Gereksinimler
 
-- Blasphemous, Windows (test edilen sürüm: 4.0.67, Steam)
+- Blasphemous'un Steam ya da GOG sürümü, Windows 10 ya da 11 (64 bit). Oyunun Steam'deki 4.0.67 sürümünde denendi.
 
-Başka bir şey gerekmez. Eklentileri oyuna yükleyen BepInEx oyununuzda yoksa kurulum aracı onu da kurar.
+Başka bir program kurmanız gerekmez.
 
-## Kurulum (3 adım)
+## Kurulum
 
-1. **[BlasphemousTR-Kurulum.exe](https://github.com/vechiron/Blasphemous-TR/releases/latest/download/BlasphemousTR-Kurulum.exe)** dosyasını indirin.
-2. Çalıştırın. Windows "Bilinmeyen yayımcı" (SmartScreen) uyarısı verirse **Ek bilgi > Yine de çalıştır** deyin; uygulama dijital olarak imzalı olmadığı için bu uyarı normaldir.
-3. **Kur**'a basın. Oyun klasörü otomatik bulunur (başka sürücüdeki Steam kütüphaneleri ve GOG dahil); bulunamazsa **Gözat** ile `Blasphemous.exe`'nin bulunduğu klasörü seçin. Oyunu başlatın, hepsi bu.
+1. Oyunu kapatın.
+2. [BlasphemousTR-Kurulum.exe](https://github.com/vechiron/Blasphemous-TR/releases/latest/download/BlasphemousTR-Kurulum.exe) dosyasını indirip açın. Nereye indirdiğiniz önemli değil.
+3. Program oyunun klasörünü Steam ve GOG kayıtlarından kendisi bulur; bulamazsa **Göz At** ile gösterin (içinde `Blasphemous.exe` olan).
+4. **Kur**'a basın. Birkaç saniye sürer.
+5. Oyunu açın. Türkçe, oyunun İngilizce dilinin yerine geçer: yazılar Türkçe değilse **Seçenekler > Oyun** bölümünde metin dilini **Türkçe** yapın.
 
-Aynı araçla güncelleyebilir ya da **Kaldır**'a basarak kaldırabilirsiniz. Kaldır yalnızca kurulumun yaptığını geri alır: BepInEx'i kendisi kurduysa onu da kaldırır, önceden varsa dokunmaz.
+Eski sürümü kurduysanız kaldırmanız gerekmez: yeni program onu tanır, isterseniz **Kaldır** ile kaldırır. Oyunda başka bir Türkçe yama varsa **Kur** onu silmeden kapatır, **Kaldır** yeniden açar.
 
-**Yazılar Türkçe görünmüyorsa:** Türkçe, oyunun İngilizce dilinin yerine geçer. Oyun başka bir dilde açılıyorsa **Seçenekler > Oyun** bölümündeki metin dili satırını **Türkçe** yapın.
+**Elle kurulum:** [BlasphemousTR.zip](https://github.com/vechiron/Blasphemous-TR/releases/latest/download/BlasphemousTR.zip) içindekilerin hepsini oyun klasörüne kopyalayın, klasörleri birleştirin. Kaldırmak için `BepInEx\plugins\BlasphemousTR` klasörünü silin.
 
-**Daha önce başka bir Türkçe yama kurduysanız:** iki çeviri aynı anda çalışamaz. Kurulum aracı öteki yamayı silmeden kapatır; Kaldır'a basınca yeniden açılır.
+### Windows neden "güvenli değil" diyor?
 
-**Elle kurulum:** [BlasphemousTR.zip](https://github.com/vechiron/Blasphemous-TR/releases/latest/download/BlasphemousTR.zip) içindekilerin hepsini oyun klasörüne kopyalayın (Steam'de: **Yönet > Yerel dosyalara göz at**), klasörleri birleştirin. Kaldırmak için `BepInEx\plugins\BlasphemousTR` klasörünü silin.
+Programı ilk açışınızda Windows "Bilgisayarınızı korudu" ya da "Bilinmeyen yayımcı" uyarısı gösterebilir. **Ek bilgi > Yine de çalıştır** deyin.
 
-Kurulum aracı komut satırından da kullanılabilir: `BlasphemousTR-Kurulum.exe /sessiz /kur` veya `/sessiz /kaldir` (isteğe bağlı olarak sonuna oyun klasörü).
+Bu uyarı programda zararlı bir şey bulunduğu için değil, program dijital olarak imzalı olmadığı için çıkar. İmza sertifikası her yıl yenilenen, ücretli bir belge; ücretsiz dağıtılan bu yama için alınmadı. Programın kaynak kodu bu depoda, indirdiğiniz dosyayı da [Güvenlik](#güvenlik) bölümündeki kodla doğrulayabilirsiniz.
 
-## Antivirüs uyarısı
+### Pencerede ne yazıyor?
 
-Bazı antivirüsler, özellikle az bilinen ve tahmine dayalı çalışanlar, kurulum aracını "şüpheli" ya da "trojan" olarak işaretleyebilir. Bu bir yanlış alarmdır. Kurulum aracının yaptığı iş, antivirüslerin gözünde zararlı yazılımlara benzer:
-
-- BepInEx'i ve eklentileri içinde taşır ve oyun klasörüne yazar. İçinde başka program dosyaları taşıyan programlar antivirüslere şüpheli görünür.
-- BepInEx, oyun klasörüne koyduğu `winhttp.dll` ile oyunla birlikte açılır ve eklentilerin oyunun kodunu çalışırken değiştirmesini sağlar. Mod yükleyiciler böyle çalışır.
-- Dijital olarak imzalı değildir.
-
-Kurulum aracının içindeki BepInEx dosyaları resmî 5.4.23.4 sürümüyle bayt bayt aynıdır. Eklentilerin ve kurulum aracının kaynak kodu bu depodadır.
-
-İndirdiğiniz dosyanın buradaki sürüm olduğunu karmasıyla doğrulayabilirsiniz: dosyanın bulunduğu klasörde PowerShell'e `Get-FileHash .\BlasphemousTR-Kurulum.exe` yazın. Çıkan değer aşağıdakiyle aynı olmalıdır (büyük/küçük harf fark etmez).
-
-| dosya (v1.0.0) | SHA-256 |
+| yazı | ne yapmalı |
 |---|---|
-| `BlasphemousTR-Kurulum.exe` | `22d6e1a805c39dbc028b05fd528296498d46aa6ebf273597f7714ded555dca0b` |
-| `BlasphemousTR.zip` | `b27dde80ee2caeb4e60ad949edef61c90062a5f820636de285b8a977bf20aec8` |
+| **Türkçe kurulu** | Oyunu açabilirsiniz. |
+| **Türkçe kurulu değil** | **Kur**'a basın. |
+| **Türkçe eksik** | Bazı dosyalar silinmiş, eski ya da başka bir Türkçe yama açık. **Kur**'a basınca düzelir. Yeniden eksiliyorsa antivirüs programınız dosyayı siliyor olabilir. |
 
-Güncel VirusTotal sonucu: [BlasphemousTR-Kurulum.exe](https://www.virustotal.com/gui/file/22d6e1a805c39dbc028b05fd528296498d46aa6ebf273597f7714ded555dca0b)
+### Kaldırma
+
+Oyunu kapatın, pencerede **Kaldır**'a basın. Yalnızca bu programın kurdukları silinir: BepInEx oyununuzda önceden varsa ya da başka eklentiler kullanıyorsa yerinde kalır.
+
+## Güvenlik
+
+- Programın kodunda internete bağlanan hiçbir şey yoktur; yönetici izni istemez. Alttaki Kick, YouTube ve Discord düğmeleri yalnızca siz tıklarsanız sayfayı tarayıcınızda açar.
+- Oyunun kendi dosyalarına dokunmaz. Oyun klasörüne çeviriyi, Türkçe harf eklentisini ve yoksa eklentileri yükleyen BepInEx'i (resmî 5.4.23.4 sürümü) ekler.
+- Oyun açıkken hiçbir şey yazmaz.
+- İmzasız olduğu, içinde başka program dosyaları taşıdığı ve BepInEx oyunla birlikte `winhttp.dll` üzerinden açıldığı için bazı antivirüsler uyarı verebilir.
+
+İndirdiğiniz dosyayı PowerShell'de `Get-FileHash .\BlasphemousTR-Kurulum.exe` ile doğrulayabilirsiniz:
+
+| dosya (sürüm 1.1.0) | SHA-256 |
+|---|---|
+| `BlasphemousTR-Kurulum.exe` | `0591d3504d0f7f178f3341870f08b98182bdf31411301c12f5f6c1a78cc6fe87` |
+| `BlasphemousTR.zip` | `b27dde80ee2caeb4e60ad949edef61c90062a5f820636de285b8a977bf20aec8` |
 
 ## İngilizce kalanlar
 
 - Jenerik ve ana menüdeki telif satırı (özgün hâliyle bırakıldı).
 - Resmin içine çizilmiş birkaç yazı.
+
+## Sorun bildirme
+
+Yanlış, tuhaf ya da eksik bir metin görürseniz veya kurulumda sorun yaşarsanız [Discord sunucumdan](https://discord.gg/pGhysmFGEE), mümkünse ekran görüntüsüyle bildirin. Bu depo yorumlara ve bildirimlere kapalı.
+
+## Destek
+
+Yama ücretsiz olarak herkesin kullanımına açık. Beğenip destek olmak isteyenler [Kick kanalıma](https://kick.com/vechiron) abone olabilir. Yaptığım öteki Türkçe yamalar [GitHub sayfamda](https://github.com/vechiron?tab=repositories).
 
 <details>
 <summary><b>Geliştiriciler ve meraklılar için</b></summary>
@@ -88,44 +109,15 @@ Güncel VirusTotal sonucu: [BlasphemousTR-Kurulum.exe](https://www.virustotal.co
 
 | yer | ne |
 |---|---|
-| `ceviri/` | çevirinin kaynağı, kategori başına bir dosya (`Kategori/ANAHTAR = metin`); `terimce.md`: üslup kararları ve terim tablosu |
-| `Turkce.txt` | eklentinin okuduğu birleşik çeviri dosyası (`ceviri/`'den biçim denetimiyle üretilir) |
+| `uygulama/` | pencerenin kaynağı (C#, WinForms); kurma ve kaldırma `Cekirdek.cs`'te |
 | `src/` | eklentilerin kodu: `BlasphemousTR.cs` (çeviri yükleyici), `TurkishFontFix/` (Türkçe harf düzeltmesi) |
-| `kurulum/` | kurulum aracının kodu ve oyuncu için BENİOKU |
-| `derle.ps1` | derleme betiği |
+| `ceviri/` | çevirinin kaynağı (`Kategori/ANAHTAR = metin`); `terimce.md`: üslup kararları ve terim tablosu |
+| `Turkce.txt` | eklentinin okuduğu birleşik çeviri dosyası |
+| `derle.ps1`, `kurulum/BENIOKU.txt` | eklentileri ve elle kurulum zip'ini derleyen betik; zip'in içindeki BENİOKU |
 
-### Derleme
-
-Windows ile gelen .NET Framework 4 derleyicisi (`csc.exe`) yeterlidir. Oyunun kurulu olması gerekir, çünkü eklenti oyunun kendi kütüphanelerine karşı derlenir. Betik BepInEx 5.4.23.4'ü resmî sürüm sayfasından indirir ve karmasını denetler.
-
-```bat
-powershell -ExecutionPolicy Bypass -File derle.ps1 "C:\Program Files (x86)\Steam\steamapps\common\Blasphemous"
-```
-
-Çıktı: `bin\BlasphemousTR-Kurulum.exe` (her şeyi içine gömülü taşıyan kurulum aracı), `bin\BlasphemousTR.zip` (elle kurulum), `bin\BlasphemousTR.dll` ve `bin\TurkishFontFix.dll` (eklentiler)
-
-### Yeni sürüm yayınlama (geliştiriciler için)
-
-1. Sürüm numarasını güncelleyin: `src/BlasphemousTR.cs` (`VERSION`), `kurulum/Kurulum.cs` (`Surum`, `AssemblyVersion`, `AssemblyFileVersion`) ve `kurulum/BENIOKU.txt` (ilk satır).
-2. `derle.ps1` ile derleyin.
-3. **Antivirüs uyarısı** bölümünde sürüm numarasını, karmaları (`Get-FileHash bin\BlasphemousTR-Kurulum.exe, bin\BlasphemousTR.zip`) ve VirusTotal bağlantısını yeni dosyalara göre güncelleyin. Bağlantının sonuç göstermesi için exe'yi VirusTotal'a bir kez yükleyin.
-4. Değişiklikleri gönderip sürümü [GitHub CLI](https://cli.github.com/) ile yayınlayın:
-
-   ```bat
-   gh release create vX.Y.Z bin\BlasphemousTR-Kurulum.exe bin\BlasphemousTR.zip --title "Blasphemous TR vX.Y.Z" --notes "Değişiklikler..."
-   ```
-
-   Dosya adlarını değiştirmeyin; README'deki "en son sürümü indir" bağlantıları bu adlara göre çalışır.
+`derle.ps1` Windows ile gelen `csc.exe` ile çalışır ve oyunun kurulu olmasını ister; BepInEx'i resmî sayfasından indirip karmasını denetler: `powershell -ExecutionPolicy Bypass -File derle.ps1 "<oyun klasörü>"`. Pencerenin kapak resmi ve logosu oyundan geldiği için depoda değil, yalnızca indirilen programın içindedir.
 
 </details>
-
-## Sorun bildirme
-
-Yanlış, tuhaf ya da eksik bir metin görürseniz veya kurulumda sorun yaşarsanız [Discord sunucumdan](https://discord.gg/pGhysmFGEE), mümkünse ekran görüntüsüyle bildirin. Bu depo yorumlara ve bildirimlere kapalı.
-
-## Destek
-
-Yama ücretsiz olarak herkesin kullanımına açık. Beğenip destek olmak isteyenler [Kick kanalıma](https://kick.com/vechiron) abone olabilir. Yaptığım öteki Türkçe yamalar [GitHub sayfamda](https://github.com/vechiron?tab=repositories).
 
 ## İletişim
 
@@ -137,7 +129,7 @@ Oyunun yapımcıları ya da hak sahipleri bu yamayla ilgili her türlü isteği,
 
 ## Lisans
 
-- Kod (`src/`, `kurulum/`, `derle.ps1`): MIT lisanslı, © 2026 Vechiron (bkz. `LICENSE`).
+- Kod (`src/`, `uygulama/`, `derle.ps1`): MIT lisanslı, © 2026 Vechiron (bkz. `LICENSE`).
 - Türkçe çeviri metni (`ceviri/`, `Turkce.txt`): © 2026 Vechiron, her hakkı saklıdır. Bu yamanın parçası olarak, değiştirilmeden dağıtılabilir.
 - Blasphemous, The Game Kitchen'ın eseridir; bu depo oyunun hiçbir dosyasını ve özgün metnini içermez.
-- BepInEx (LGPL-2.1) ve beraberindeki HarmonyX, MonoMod, Mono.Cecil (MIT) kurulum aracına değiştirilmeden gömülür: https://github.com/BepInEx/BepInEx
+- BepInEx (LGPL-2.1) ve beraberindeki HarmonyX, MonoMod, Mono.Cecil (MIT) kurulum programına değiştirilmeden gömülür: https://github.com/BepInEx/BepInEx

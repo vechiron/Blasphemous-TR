@@ -1,7 +1,7 @@
 # derle.ps1 - Blasphemous TR derleme betigi. Hazirlayan: Vechiron
 # Kullanim: powershell -ExecutionPolicy Bypass -File derle.ps1 ["C:\...\Blasphemous"]
 #   (yol verilmezse Steam'in varsayilan kurulum yolu kullanilir)
-# Cikti (bin\): BlasphemousTR.dll, TurkishFontFix.dll, BlasphemousTR-Kurulum.exe, BlasphemousTR.zip
+# Cikti (bin\): BlasphemousTR.dll, TurkishFontFix.dll, BlasphemousTR.zip (kurulum penceresinin kaynagi: uygulama\)
 # Indirilen (bin\indir\, karmasi sabit): resmi BepInEx 5.4.23.4
 # Iki eklenti: src\BlasphemousTR.cs (ceviri yukleyici), src\TurkishFontFix\ (Turkce harf duzeltmesi)
 # Derleme duzeni: csc v4, -nostdlib, oyunun Managed kutuphaneleri (CLR 2.0 / Unity 2017.4), C# 5.
@@ -65,7 +65,7 @@ try {
     & $csc -noconfig "@$rsp"
     if ($LASTEXITCODE -ne 0) { Write-Output "TurkishFontFix derlenemedi (csc cikis $LASTEXITCODE)"; exit 1 }
 
-    # 4) gomulecek dosyalar; ad = onek + oyun klasorune gore yol:
+    # 4) pakete girecek dosyalar; ad = onek + oyun klasorune gore yol:
     #    "B/" BepInEx (kurulum araci yalniz BepInEx yoksa yazar) - "E/" eklentiler (her kurulumda yazilir)
     $kaynaklar = @()
     foreach ($g in (Get-ChildItem $bep -Recurse -File -Force)) {
@@ -75,19 +75,9 @@ try {
     $kaynaklar += [pscustomobject]@{ Ad = 'E/BepInEx/plugins/BlasphemousTR/Turkce.txt'; Yol = (Join-Path $kok 'Turkce.txt') }
     $kaynaklar += [pscustomobject]@{ Ad = 'E/BepInEx/plugins/TurkishFontFix/TurkishFontFix.dll'; Yol = $fontDll }
 
-    # 5) kurulum araci
     $k = Join-Path $kok 'kurulum'
-    $exe = Join-Path $bin 'BlasphemousTR-Kurulum.exe'
-    $a = @('-nologo', '-target:winexe', '-optimize+', '-codepage:65001',
-        ('-win32icon:"' + (Join-Path $k 'simge.ico') + '"'), ('-win32manifest:"' + (Join-Path $k 'app.manifest') + '"'),
-        '-r:System.Windows.Forms.dll', '-r:System.Drawing.dll', ('-out:"' + $exe + '"'))
-    foreach ($x in $kaynaklar) { $a += ('-resource:"' + $x.Yol + '",' + $x.Ad) }
-    $a += ('"' + (Join-Path $k 'Kurulum.cs') + '"')
-    $rsp = Rsp $a 'kurulum.rsp'
-    & $csc "@$rsp"
-    if ($LASTEXITCODE -ne 0) { Write-Output "Kurulum araci derlenemedi (csc cikis $LASTEXITCODE)"; exit 1 }
 
-    # 6) elle kurulum zip'i: icindekiler oyun klasorune kopyalanir; BENIOKU BOM + CRLF
+    # 5) elle kurulum zip'i: icindekiler oyun klasorune kopyalanir; BENIOKU BOM + CRLF
     $oku = [IO.File]::ReadAllText((Join-Path $k 'BENIOKU.txt')).Replace("`r`n", "`n").Replace("`n", "`r`n")
     $okuYol = Join-Path $yap 'BlasphemousTR-BENIOKU.txt'
     [IO.File]::WriteAllText($okuYol, $oku, (New-Object Text.UTF8Encoding $true))
@@ -99,7 +89,7 @@ try {
     [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($za, $okuYol, 'BlasphemousTR-BENIOKU.txt') | Out-Null
     $za.Dispose(); $zs.Dispose()
 
-    foreach ($g in @($dll, $fontDll, $exe, $zip)) { Write-Output "Derlendi: $g" }
+    foreach ($g in @($dll, $fontDll, $zip)) { Write-Output "Derlendi: $g" }
     exit 0
 } catch {
     Write-Output "Hata: $_"

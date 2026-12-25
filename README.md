@@ -1,17 +1,31 @@
-# Blasphemous TR: Blasphemous Türkçe çevirisi
+# Blasphemous – Türkçe Yama
 
-Blasphemous'un bütün metni Türkçe: menüler, diyaloglar, eşya ve dua açıklamaları, öğreticiler, harita. Çeviri İngilizceden yapıldı; anlamı belirsiz yerlerde oyunun asıl dili olan İspanyolcaya bakıldı. **ğ, ş, ı, İ** harfleri oyunun kendi piksel yazı stilinde görünür (Türkçe harf düzeltmesi dahil).
+Blasphemous'un bütün metni Türkçe: menüler, konuşmalar, eşya ve dua açıklamaları, öğreticiler, harita. Çeviri İngilizceden yapıldı, anlamı belirsiz yerlerde oyunun asıl dili olan İspanyolcaya bakıldı. **ğ, ş, ı, İ** harfleri oyunun kendi piksel yazı stilinde görünür.
+
+<p align="center">
+  <a href="https://github.com/vechiron/Blasphemous-TR/releases/latest/download/BlasphemousTR-Kurulum.exe"><img src="gorseller/dugme-indir.png" width="210" alt="Yamayı indir"></a>
+</p>
+
+<p align="center">
+  BlasphemousTR-Kurulum.exe, 2 MB · <a href="https://github.com/vechiron/Blasphemous-TR/releases">Tüm sürümler</a>
+</p>
+
+<p align="center">
+  Hazırlayan: <b>Vechiron</b>
+</p>
+
+<p align="center">
+  <a href="https://kick.com/vechiron"><img src="gorseller/dugme-kick.png" width="104" alt="Kick"></a>
+  <a href="https://www.youtube.com/@vechiron"><img src="gorseller/dugme-youtube.png" width="134" alt="YouTube"></a>
+  <a href="https://discord.gg/pGhysmFGEE"><img src="gorseller/dugme-discord.png" width="128" alt="Discord"></a>
+</p>
+
+## Oyunda nasıl görünüyor?
 
 <p align="center">
   <img src="gorseller/envanter.png" width="49%" alt="Envanter: Diken eşyasının Türkçe açıklaması">
   <img src="gorseller/harita.png" width="49%" alt="Harita: SESSİZ KEDER KARDEŞLİĞİ">
 </p>
-
-Hazırlayan: **Vechiron**
-
-### ⬇ [Kurulum dosyasını indir (BlasphemousTR-Kurulum.exe)](https://github.com/vechiron/Blasphemous-TR/releases/latest/download/BlasphemousTR-Kurulum.exe)
-
-Tüm sürümler: [Releases](https://github.com/vechiron/Blasphemous-TR/releases)
 
 ## Gereksinimler
 
@@ -59,7 +73,10 @@ Güncel VirusTotal sonucu: [BlasphemousTR-Kurulum.exe](https://www.virustotal.co
 - Jenerik ve ana menüdeki telif satırı (özgün hâliyle bırakıldı).
 - Resmin içine çizilmiş birkaç yazı.
 
-## Nasıl çalışır?
+<details>
+<summary><b>Geliştiriciler ve meraklılar için</b></summary>
+
+### Nasıl çalışır?
 
 - BepInEx eklentisi (`BlasphemousTR.dll`) oyun açılırken `Turkce.txt`'deki çeviriyi oyunun dil sistemine (I2 Localization) İngilizce dilinin yerine yükler.
 - Oyunun büyük harfe çevirdiği başlıklarda Türkçe kuralı uygular: "ERİŞİLEBİLİRLİK" ("ERIŞILEBILIRLIK" değil).
@@ -67,7 +84,7 @@ Güncel VirusTotal sonucu: [BlasphemousTR-Kurulum.exe](https://www.virustotal.co
 - Oyun dosyalarına dokunmaz; her şey oyun çalışırken bellekte yapılır.
 - Çalıştığını görmek için: oyunu bir kez açıp kapattıktan sonra `BepInEx\LogOutput.log` dosyasında `[Blasphemous TR]` satırları görünür.
 
-## Depo düzeni
+### Depo düzeni
 
 | yer | ne |
 |---|---|
@@ -77,7 +94,7 @@ Güncel VirusTotal sonucu: [BlasphemousTR-Kurulum.exe](https://www.virustotal.co
 | `kurulum/` | kurulum aracının kodu ve oyuncu için BENİOKU |
 | `derle.ps1` | derleme betiği |
 
-## Derleme
+### Derleme
 
 Windows ile gelen .NET Framework 4 derleyicisi (`csc.exe`) yeterlidir. Oyunun kurulu olması gerekir, çünkü eklenti oyunun kendi kütüphanelerine karşı derlenir. Betik BepInEx 5.4.23.4'ü resmî sürüm sayfasından indirir ve karmasını denetler.
 
@@ -87,7 +104,7 @@ powershell -ExecutionPolicy Bypass -File derle.ps1 "C:\Program Files (x86)\Steam
 
 Çıktı: `bin\BlasphemousTR-Kurulum.exe` (her şeyi içine gömülü taşıyan kurulum aracı), `bin\BlasphemousTR.zip` (elle kurulum), `bin\BlasphemousTR.dll` ve `bin\TurkishFontFix.dll` (eklentiler)
 
-## Yeni sürüm yayınlama (geliştiriciler için)
+### Yeni sürüm yayınlama (geliştiriciler için)
 
 1. Sürüm numarasını güncelleyin: `src/BlasphemousTR.cs` (`VERSION`), `kurulum/Kurulum.cs` (`Surum`, `AssemblyVersion`, `AssemblyFileVersion`) ve `kurulum/BENIOKU.txt` (ilk satır).
 2. `derle.ps1` ile derleyin.
@@ -99,6 +116,24 @@ powershell -ExecutionPolicy Bypass -File derle.ps1 "C:\Program Files (x86)\Steam
    ```
 
    Dosya adlarını değiştirmeyin; README'deki "en son sürümü indir" bağlantıları bu adlara göre çalışır.
+
+</details>
+
+## Sorun bildirme
+
+Yanlış, tuhaf ya da eksik bir metin görürseniz veya kurulumda sorun yaşarsanız [Discord sunucumdan](https://discord.gg/pGhysmFGEE), mümkünse ekran görüntüsüyle bildirin. Bu depo yorumlara ve bildirimlere kapalı.
+
+## Destek
+
+Yama ücretsiz olarak herkesin kullanımına açık. Beğenip destek olmak isteyenler [Kick kanalıma](https://kick.com/vechiron) abone olabilir. Yaptığım öteki Türkçe yamalar [GitHub sayfamda](https://github.com/vechiron?tab=repositories).
+
+## İletişim
+
+**Ahmet Gürkan** (Vechiron) · [vechiron@gmail.com](mailto:vechiron@gmail.com)
+
+Oyunun yapımcıları ya da hak sahipleri bu yamayla ilgili her türlü isteği, kaldırılması dahil, bu adrese yazabilir.
+
+*To the developers and rights holders: this is a free, non-commercial fan project. If you would like anything changed or removed, please write to the address above.*
 
 ## Lisans
 
